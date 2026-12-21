@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import StatGrid from '../components/StatGrid'
 import CtaBanner from '../components/CtaBanner'
+import BrandsWeWorkWith from '../components/BrandsWeWorkWith'
 import Reveal from '../components/Reveal'
 import usePageTitle from '../hooks/usePageTitle'
 import './Home.css'
@@ -135,6 +136,8 @@ function Home() {
           </Reveal>
         </div>
       </section>
+
+      <BrandsWeWorkWith />
 
       <section className="section section--dark glow-surface">
         <div className="container strength-grid">

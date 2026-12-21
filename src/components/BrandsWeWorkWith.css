@@ -1,0 +1,215 @@
+.bw-section {
+  overflow: hidden;
+}
+
+.bw-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.bw-copy h2 {
+  margin-top: 14px;
+  font-size: clamp(28px, 3.6vw, 44px);
+  line-height: 1.1;
+}
+
+.bw-copy > p {
+  margin-top: 18px;
+  max-width: 520px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.bw-names {
+  margin-top: 26px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.bw-names li {
+  padding: 8px 16px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #fff;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.bw-visual {
+  display: flex;
+  justify-content: center;
+}
+
+/* ---------- orbit ---------- */
+
+.bw-orbit {
+  position: relative;
+  width: min(100%, 520px);
+  aspect-ratio: 1;
+}
+
+.bw-orbit-lines {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.bw-orbit-line {
+  stroke: rgba(11, 11, 12, 0.22);
+  stroke-width: 0.6;
+}
+
+.bw-orbit-center {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 26%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: #fff;
+  border: 2px solid var(--line);
+  box-shadow: 0 0 0 6px #fff;
+}
+
+.bw-orbit-center img {
+  width: 78%;
+  height: auto;
+  object-fit: contain;
+}
+
+.bw-orbit-node-wrap {
+  position: absolute;
+  width: var(--bw-node, 23%);
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+}
+
+.bw-orbit-node-wrap:hover {
+  z-index: 5;
+}
+
+.bw-orbit-node {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid var(--line);
+  box-shadow: 0 0 0 0 rgba(11, 11, 12, 0);
+  transition: box-shadow 0.35s ease;
+}
+
+.bw-orbit-node img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transform: scale(0.86);
+}
+
+.bw-orbit-node-wrap:hover .bw-orbit-node {
+  box-shadow: 0 0 0 8px rgba(11, 11, 12, 0.06), 0 16px 36px rgba(11, 11, 12, 0.16);
+}
+
+/* ---------- scrolling strip ---------- */
+
+.bw-marquee-wrap {
+  margin-top: 56px;
+}
+
+.bw-marquee {
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+
+.bw-marquee-track {
+  display: flex;
+  width: max-content;
+  gap: 18px;
+  padding-right: 18px; /* equals gap, so both copies loop with no seam */
+  animation: bw-scroll 32s linear infinite;
+}
+
+.bw-marquee:hover .bw-marquee-track {
+  animation-play-state: paused;
+}
+
+.bw-chip {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 132px;
+  height: 96px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: #fff;
+  overflow: hidden;
+}
+
+.bw-chip img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transform: scale(0.9);
+}
+
+@keyframes bw-scroll {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Reduced motion: no auto-scroll, user scrolls the strip by hand. */
+@media (prefers-reduced-motion: reduce) {
+  .bw-marquee {
+    overflow-x: auto;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+
+  .bw-marquee-track {
+    animation: none;
+  }
+
+  .bw-chip[aria-hidden='true'] {
+    display: none;
+  }
+}
+
+/* ---------- responsive ---------- */
+
+@media (max-width: 900px) {
+  .bw-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 640px) {
+  .bw-orbit {
+    width: min(94vw, 380px);
+  }
+
+  .bw-chip {
+    width: 104px;
+    height: 76px;
+  }
+
+  .bw-marquee-wrap {
+    margin-top: 40px;
+  }
+}
