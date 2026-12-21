@@ -3,19 +3,11 @@ import CtaBanner from '../components/CtaBanner'
 import Reveal from '../components/Reveal'
 import usePageTitle from '../hooks/usePageTitle'
 import shashwatAgarwalPhoto from '../assets/leadership/shashwat-agarwal.jpg'
-import yGurujiPhoto from '../assets/leadership/y-guruji.jpg'
 import nabinKhetanPhoto from '../assets/leadership/nabin-khetan.jpg'
-import hemanthMandaPhoto from '../assets/leadership/hemanth-manda.jpg'
 import rishiGuptaPhoto from '../assets/leadership/rishi-gupta.jpg'
 import './Leadership.css'
 
 const leaders = [
-  {
-    name: 'Y Guru',
-    role: 'Founder & CMD, Celkon Group',
-    photo: yGurujiPhoto,
-    bio: 'Mr. Y Guruswamy Naidu, Founder and CMD of Celkon Group, boasts over three decades of groundbreaking experience in the mobile industry. A pioneer in retail, distribution, and manufacturing, he embodies the philosophy "Here to Where," emphasizing success as an ongoing journey. From humble beginnings, Mr. Guru has revolutionized mobile and electronics manufacturing, seamlessly blending technology and human sensibilities. Under his leadership, Celkon Group thrives on passion and innovation, shaping the future of the industry. His journey stands as a beacon in the fast-paced tech world, showcasing the impact of visionary leadership.',
-  },
   {
     name: 'Shashwat Agarwal',
     role: 'Founder & CEO, Dashmobiles Private Limited',
@@ -27,12 +19,6 @@ const leaders = [
     role: 'CFO, Dashmobiles Private Limited',
     photo: nabinKhetanPhoto,
     bio: 'Nabin Khetan leads the financial operations at Dashmobiles with a focus on precision and scalable growth. By aligning our financial objectives with our core business goals, Nabin has streamlined our processes and ensured that our resources are utilized to deliver maximum value to our clients. His analytical approach and strategic foresight are vital to our mission, ensuring that Dashmobiles remains agile and resilient in an ever-evolving market.',
-  },
-  {
-    name: 'Hemanth Manda',
-    role: 'Director, Unicorn Distribution Pvt. Ltd.',
-    photo: hemanthMandaPhoto,
-    bio: 'Hemanth is a business professional with more than 10 years of experience in electronic exports from India, with strong relationships across Dubai, Hong Kong, Miami and Europe. His skills span business planning, new business development and operations.',
   },
   {
     name: 'Rishi Gupta',

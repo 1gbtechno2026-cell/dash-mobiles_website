@@ -64,10 +64,7 @@ function Contact() {
                   Dashmobiles Private Limited
                 </a>
               </li>
-              <li>
-                <span className="contact-label">Presence</span>
-                <span>North India | South India | Pan-India Business Network</span>
-              </li>
+              
             </ul>
           </Reveal>
 

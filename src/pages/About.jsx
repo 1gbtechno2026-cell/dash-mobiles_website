@@ -19,7 +19,7 @@ const pillars = [
   },
   {
     title: 'Market Connectivity',
-    text: 'Deep relationships with distributors and business partners, backed by the Group’s retail footprint of 100+ Select Mobiles stores.',
+    text: 'Deep relationships with distributors and business partners',
   },
   {
     title: 'Execution',
@@ -99,8 +99,7 @@ function About() {
             </p>
             <p>
               Supported by a Group ecosystem with more than &#8377;9,000 crore in combined business
-              volume, approximately 350+ distributors and a retail network of more than 100 Select
-              Mobiles stores, Dashmobiles is building for the future with ambition and focus.
+              volume, approximately 350+ distributors , Dashmobiles is building for the future with ambition and focus.
             </p>
             <ul className="growth-lines">
               <li>Our journey is driven by technology.</li>

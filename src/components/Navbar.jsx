@@ -7,8 +7,6 @@ import './Navbar.css'
 const links = [
   { to: '/', label: 'Home' },
   { to: '/about', label: 'About' },
-  { to: '/what-we-do', label: 'What We Do' },
-  { to: '/our-group', label: 'Our Group' },
   { to: '/leadership', label: 'Leadership' },
   { to: '/vision-mission', label: 'Vision & Values' },
   { to: '/portfolio', label: 'Portfolio' },

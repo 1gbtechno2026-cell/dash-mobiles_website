@@ -19,15 +19,13 @@ const heroItem = {
 const heroStats = [
   { value: '₹5,500+ Cr', label: 'Standalone turnover, FY 2025–26' },
   { value: '₹9,000+ Cr', label: 'Combined Group business volume' },
-  { value: '350+', label: 'Distributors nationwide' },
-  { value: '100+', label: 'Celekt Mobiles stores — AP & Telangana' },
+  
 ]
 
 const glanceStats = [
   { value: '₹5,500+ Cr', label: 'Standalone turnover of Dashmobiles Private Limited in FY 2025–26' },
   { value: '₹9,000+ Cr', label: 'Combined business volume of the Group' },
-  { value: '350+', label: 'A growing B2B distribution ecosystem of distributors' },
-  { value: '100+', label: 'Celekt Mobiles retail stores across Andhra Pradesh & Telangana' },
+  
 ]
 
 const categories = [
@@ -41,7 +39,7 @@ const categories = [
 
 const strengths = [
   'A network of approximately 350+ distributors',
-  'Strong business presence across North and South India',
+  'Strong business presence across Pan India',
   'Multi-category consumer electronics portfolio',
   'Large-volume B2B business capability',
   'Focus on new products only',
@@ -78,7 +76,7 @@ function Home() {
             <motion.p className="hero-text" variants={heroItem}>
               Dashmobiles Private Limited is a fast-growing B2B electronics distribution company serving a
               wide network of distributors and business partners across India — connecting new and premium
-              consumer electronics with markets across the major business belts of North and South India.
+              consumer electronics with markets across the major business across Pan India.
             </motion.p>
             <motion.div className="hero-actions" variants={heroItem}>
               <Link to="/contact" className="btn btn--light">Partner With Us</Link>

@@ -4,8 +4,6 @@ import './Footer.css'
 
 const explore = [
   { to: '/about', label: 'About Dashmobiles' },
-  { to: '/what-we-do', label: 'What We Do' },
-  { to: '/our-group', label: 'Our Group' },
   { to: '/leadership', label: 'Leadership' },
   { to: '/vision-mission', label: 'Vision, Mission & Values' },
   { to: '/portfolio', label: 'Company Portfolio' },
@@ -16,12 +14,7 @@ const group = [
   'Dashmobiles Private Limited',
   '1GB Techno Solutions Private Limited',
   'Perfect Telelinks Private Limited',
-  'Unicorn Distribution Private Limited (UDPL)',
-  'Transparent Deals',
-  'Kikaku Exim Private Limited',
-  'Phonehive Private Limited',
-  'Tranzfone Private Limited',
-  'Celekt Mobiles',
+  'Transparent Deals'
 ]
 
 const CONTACT_EMAIL = 'info@dash-mobiles.com'
@@ -78,8 +71,7 @@ function Footer() {
                 LinkedIn
               </a>
             </li>
-            <li>North India &amp; South India Presence</li>
-          </ul>
+                     </ul>
         </div>
       </div>
 

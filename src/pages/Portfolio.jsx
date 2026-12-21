@@ -9,20 +9,15 @@ import RevealLines from '../components/RevealLines'
 import AnimatedCounter from '../components/AnimatedCounter'
 import Icon from '../components/Icon'
 import shashwatAgarwalPhoto from '../assets/leadership/shashwat-agarwal.jpg'
-import yGurujiPhoto from '../assets/leadership/y-guruji.jpg'
 import rishiGuptaPhoto from '../assets/leadership/rishi-gupta.jpg'
 import nabinKhetanPhoto from '../assets/leadership/nabin-khetan.jpg'
-import hemanthMandaPhoto from '../assets/leadership/hemanth-manda.jpg'
 import oneGbKartLogo from '../assets/brands/1gb-kart-logo.jpg'
 import oneGbKartIcon from '../assets/brands/1gb-kart-icon.png'
 import oneGbKartIconCard from '../assets/brands/1gb-kart-icon-card.jpg'
-import unicornLogo from '../assets/brands/unicorn-logo.jpg'
+
 import perfectTelelinksLogo from '../assets/brands/PERFECTTELILINKS_LOGO.jpg'
 import transparentDealsLogo from '../assets/brands/TRANSPARETN_LOGO.jpg'
-import kikakuEximLogo from '../assets/brands/KIKAKU_LOGO.jpg'
-import phonehiveLogo from '../assets/brands/PHONEHIVE_LOGO.jpg'
-import tranzfoneLogo from '../assets/brands/TRANZFONE_LOGO.jpg'
-import celektLogo from '../assets/brands/celekt-logo.jpg'
+
 import oneplusLogo from '../assets/brands/oneplus-logo.png'
 import dashmobilesLogo from '../assets/brands/DASHMOBILES_FOR_PORTFOLIO.png'
 import distributionEcosystemImg from '../assets/brands/distribution-ecosystem.png'
@@ -116,7 +111,7 @@ function GrowthChart() {
 
 const pillars = [
   { icon: 'chart', title: 'Scale', text: 'A distribution ecosystem and business presence spanning major North and South Indian markets, built for large-volume B2B requirements.' },
-  { icon: 'network', title: 'Market Connectivity', text: 'Deep relationships with distributors and business partners, backed by a retail footprint of 100+ "Celekt" stores.' },
+  { icon: 'network', title: 'Market Connectivity', text: 'Deep relationships with distributors and business partners.' },
   { icon: 'target', title: 'Execution', text: 'A focus on reliable supply, efficient execution, quality service and sustainable long-term relationships.' },
 ]
 
@@ -124,19 +119,9 @@ const stats = [
   { value: '₹5,500+ Cr', label: 'Standalone turnover — Dashmobiles, FY 2025–26' },
   { value: '₹9,000+ Cr', label: 'Combined business volume of the Group' },
   { value: '350+', label: 'Business partners / distributors' },
-  { value: '100+', label: '"Celekt" retail stores — Andhra Pradesh & Telangana' },
 ]
 
 const chips = ['Pan India Presence', 'Multi-Category Portfolio']
-
-const categories = [
-  { no: '01', icon: 'smartphone', title: 'Electronics & Mobile Devices', text: 'A broad portfolio of Android and Apple smartphones & mobile devices, serving the evolving requirements of the consumer electronics market.' },
-  { no: '02', icon: 'laptop', title: 'Computing & Tablets', text: 'MacBooks, iPads, tablets and other personal computing devices for modern business and consumer requirements.' },
-  { no: '03', icon: 'headphones', title: 'Audio Products', text: 'Wireless earbuds, AirPods, neckbands and other personal audio devices.' },
-  { no: '04', icon: 'watch', title: 'Smart Wearables', text: 'Smartwatches, WHOOP devices and other connected wearable technologies designed for today’s technology-driven consumer.' },
-  { no: '05', icon: 'camera', title: 'Imaging & Optics', text: 'Cameras, camera lenses and related imaging products for professional and consumer applications.' },
-  { no: '06', icon: 'glasses', title: 'Next-Generation Smart Technology', text: 'Smart glasses, including Meta smart glasses, and other emerging connected technology products.' },
-]
 
 const strengths = [
   'A network of approximately 350+ Business Partners',
@@ -149,16 +134,11 @@ const strengths = [
 ]
 
 const work = [
-  { no: '01', name: 'Unicorn Distribution', tag: 'Global Exports — UDPL', logo: unicornLogo },
-  { no: '02', name: 'Celekt Mobiles', tag: 'Retail — 100+ Stores, AP & Telangana', logo: celektLogo, logoFlush: true },
   { no: '03', name: '1GB Techno Solutions Private Limited', tag: 'B2B Platform — 1GBKART.COM', logo: oneGbKartIconCard },
   { no: '04', name: 'Perfect Telelinks Private Limited', tag: 'Telecom & Electronics', logo: perfectTelelinksLogo },
   { no: '05', name: 'Dashmobiles Private Limited', tag: 'B2B Electronics Distribution', logo: dashmobilesLogo },
   { no: '06', name: 'Transparent Deals', tag: 'Group Company', logo: transparentDealsLogo },
-  { no: '07', name: 'Kikaku Exim Private Limited', tag: 'Import & Export', logo: kikakuEximLogo },
-  { no: '08', name: 'Phonehive Private Limited', tag: 'Mobile Devices', logo: phonehiveLogo },
-  { no: '09', name: 'Tranzfone Private Limited', tag: 'Telecom & Electronics', logo: tranzfoneLogo },
-]
+  ]
 
 const kartPortfolio = [
   'A single B2B marketplace for smartphones and electronics across every leading brand — built for large-volume, business-to-business ordering.',
@@ -180,12 +160,6 @@ const brandColors = {
 
 const leaders = [
   {
-    name: 'Y Guru',
-    role: 'Founder & CMD, Celkon Group',
-    photo: yGurujiPhoto,
-    bio: 'Mr. Y Guruswamy Naidu, Founder and CMD of Celkon Group, boasts over three decades of groundbreaking experience in the mobile industry. A pioneer in retail, distribution, and manufacturing, he embodies the philosophy "Here to Where," emphasizing success as an ongoing journey. From humble beginnings, Mr. Guru has revolutionized mobile and electronics manufacturing, seamlessly blending technology and human sensibilities. Under his leadership, Celkon Group thrives on passion and innovation, shaping the future of the industry. His journey stands as a beacon in the fast-paced tech world, showcasing the impact of visionary leadership.',
-  },
-  {
     name: 'Shashwat Agarwal',
     role: 'Founder & CEO, Dashmobiles Private Limited',
     photo: shashwatAgarwalPhoto,
@@ -196,12 +170,6 @@ const leaders = [
     role: 'CFO, Dashmobiles Private Limited',
     photo: nabinKhetanPhoto,
     bio: 'Nabin Khetan leads the financial operations at Dashmobiles with a focus on precision and scalable growth. By aligning our financial objectives with our core business goals, Nabin has streamlined our processes and ensured that our resources are utilized to deliver maximum value to our clients. His analytical approach and strategic foresight are vital to our mission, ensuring that Dashmobiles remains agile and resilient in an ever-evolving market.',
-  },
-  {
-    name: 'Hemanth Manda',
-    role: 'Director, Unicorn Distribution Pvt. Ltd.',
-    photo: hemanthMandaPhoto,
-    bio: 'Hemanth is a business professional with more than 10 years of experience in electronic exports from India, with strong relationships across Dubai, Hong Kong, Miami and Europe. His skills span business planning, new business development and operations.',
   },
   {
     name: 'Rishi Gupta',
@@ -275,9 +243,8 @@ function About() {
               &#8377;5,500 crore, marking a significant milestone in the company&rsquo;s growth journey.
             </p>
             <p>
-              Backed by a growing network of 350+ distributors and business partners and a retail
-              footprint of 100+ &ldquo;Celekt&rdquo; stores, the company continues to expand its reach
-              across North and South Indian markets &mdash; building the operational scale needed to
+              Backed by a growing network of 350+ distributors and business partners , the company continues to expand its reach
+              across Pan Indian markets &mdash; building the operational scale needed to
               serve large-volume B2B requirements reliably and efficiently.
             </p>
             <div className="pf-cine-about-highlight">
@@ -353,99 +320,6 @@ function Stats() {
   )
 }
 
-function CategoryIcon({ name, size = 40 }) {
-  const shapes = {
-    smartphone: (
-      <>
-        <rect x="6" y="2" width="12" height="20" rx="3.2" fill="currentColor" />
-        <rect x="8" y="4.6" width="8" height="12.8" rx="1" fill="rgba(255,255,255,0.95)" />
-        <circle cx="12" cy="19.4" r="1.05" fill="rgba(11,11,12,0.4)" />
-      </>
-    ),
-    laptop: (
-      <>
-        <path d="M4.5 5.5A1.5 1.5 0 0 1 6 4h12a1.5 1.5 0 0 1 1.5 1.5v9h-15z" fill="currentColor" />
-        <rect x="6.8" y="6.3" width="10.4" height="6.2" rx="0.7" fill="rgba(255,255,255,0.95)" />
-        <path d="M2 18.5h20l-1.8 2.3a1.2 1.2 0 0 1 -0.95 0.45H4.75a1.2 1.2 0 0 1 -0.95 -0.45z" fill="currentColor" opacity="0.85" />
-      </>
-    ),
-    headphones: (
-      <>
-        <path d="M4.5 13.8v-1.3a7.5 7.5 0 0 1 15 0v1.3" stroke="currentColor" strokeWidth="2.3" fill="none" strokeLinecap="round" />
-        <rect x="2.6" y="13.2" width="4.2" height="7.2" rx="2.1" fill="currentColor" />
-        <rect x="17.2" y="13.2" width="4.2" height="7.2" rx="2.1" fill="currentColor" />
-      </>
-    ),
-    watch: (
-      <>
-        <path d="M9.3 2.6h5.4l0.7 4h-6.8z M9.3 21.4h5.4l0.7 -4h-6.8z" fill="currentColor" />
-        <circle cx="12" cy="12" r="6" fill="currentColor" />
-        <circle cx="12" cy="12" r="3.3" fill="rgba(255,255,255,0.95)" />
-        <path d="M12 10.1v2.1l1.5 1" stroke="rgba(11,11,12,0.4)" strokeWidth="1" fill="none" strokeLinecap="round" strokeLinejoin="round" />
-      </>
-    ),
-    camera: (
-      <>
-        <path d="M4 8.5h3.6L9 6h6l1.4 2.5H20a1 1 0 0 1 1 1v9a1 1 0 0 1 -1 1H4a1 1 0 0 1 -1 -1v-9a1 1 0 0 1 1 -1z" fill="currentColor" />
-        <circle cx="12" cy="13.2" r="3.6" fill="rgba(255,255,255,0.95)" />
-        <circle cx="12" cy="13.2" r="1.5" fill="rgba(11,11,12,0.4)" />
-        <circle cx="17.3" cy="7.6" r="0.9" fill="rgba(255,255,255,0.95)" />
-      </>
-    ),
-    glasses: (
-      <>
-        <rect x="1.6" y="9.3" width="8.8" height="6.6" rx="2.6" fill="currentColor" />
-        <rect x="13.6" y="9.3" width="8.8" height="6.6" rx="2.6" fill="currentColor" />
-        <path d="M3.3 11l3.4 -0.6" stroke="rgba(255,255,255,0.45)" strokeWidth="0.9" fill="none" strokeLinecap="round" />
-        <path d="M15.3 11l3.4 -0.6" stroke="rgba(255,255,255,0.45)" strokeWidth="0.9" fill="none" strokeLinecap="round" />
-        <path d="M10.4 11.5h3.2" stroke="currentColor" strokeWidth="1.8" fill="none" strokeLinecap="round" />
-        <path d="M1.6 11.6 0.2 10.9 M22.4 11.6l1.4 -0.7" stroke="currentColor" strokeWidth="1.6" fill="none" strokeLinecap="round" />
-        <path d="M19.4 1.4c0.3 1.6 1 2.3 2.6 2.6 -1.6 0.3 -2.3 1 -2.6 2.6 -0.3 -1.6 -1 -2.3 -2.6 -2.6 1.6 -0.3 2.3 -1 2.6 -2.6z" fill="currentColor" />
-      </>
-    ),
-  }
-
-  return (
-    <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true">
-      {shapes[name] || null}
-    </svg>
-  )
-}
-
-function WhatWeDo() {
-  return (
-    <section className="pf-cine-section">
-      <div className="pf-cine-container">
-        <SectionHead
-          eyebrow="What We Do"
-          lines={['Connecting technology', 'with business opportunities.']}
-          text="Dashmobiles Private Limited operates in the B2B sale and distribution of new consumer electronics and technology products, connecting a wide network of distributors and business partners across our key markets."
-        />
-        <div className="pf-cine-category-grid">
-          {categories.map((item, index) => (
-            <motion.div
-              className="pf-cine-category-card"
-              key={item.title}
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: '-10%' }}
-              transition={{ duration: 0.6, delay: (index % 2) * 0.1, ease: [0.16, 1, 0.3, 1] }}
-            >
-              <div className="pf-cine-category-head">
-                <span className="pf-cine-icon-badge pf-cine-icon-badge--lg">
-                  <CategoryIcon name={item.icon} size={40} />
-                </span>
-              </div>
-              <h3>{item.title}</h3>
-              <p>{item.text}</p>
-            </motion.div>
-          ))}
-        </div>
-      </div>
-    </section>
-  )
-}
-
 function B2BStrength() {
   return (
     <section className="pf-cine-section pf-cine-section--soft">
@@ -509,9 +383,7 @@ function FeaturedWork() {
           <h2 className="pf-cine-work-heading">A Diversified Business Ecosystem</h2>
           <p className="pf-cine-section-text">
             Dashmobiles is part of a growing group of companies operating across electronics
-            distribution, technology products and retail — with a combined business volume exceeding
-            &#8377;9,000 crore and a retail footprint of 100+ &ldquo;Celekt&rdquo; stores across Andhra
-            Pradesh and Telangana.
+            distribution, technology products .
           </p>
         </div>
         <motion.div className="pf-cine-work-row" style={{ x }} ref={rowRef}>
@@ -532,9 +404,6 @@ function FeaturedWork() {
               <span className="pf-cine-card-tag">{item.tag}</span>
             </div>
           ))}
-          <Link to="/our-group" className="pf-cine-card pf-cine-card--end">
-            <span className="pf-cine-card-title">More at Our Group &rarr;</span>
-          </Link>
         </motion.div>
       </div>
     </section>
@@ -853,7 +722,7 @@ function ClosingCta() {
 }
 
 function Portfolio() {
-  usePageTitle('Interactive Portfolio')
+  usePageTitle(' Portfolio')
   const scrollRef = useLenis()
   const reduceMotion = usePrefersReducedMotion()
 
@@ -863,36 +732,10 @@ function Portfolio() {
         <Scene scrollRef={scrollRef} reduceMotion={reduceMotion} />
       </div>
 
-      <section className="pf-cine-hero">
-        <div className="pf-cine-container pf-cine-hero-row">
-          <div className="pf-cine-hero-copy">
-            <span className="pf-cine-eyebrow">Dashmobiles Private Limited — B2B Electronics Distribution</span>
-            <RevealLines
-              as="h1"
-              className="pf-cine-headline"
-              lines={['BUILT FOR SCALE.', 'DRIVEN BY TECHNOLOGY.', 'CONNECTED', 'ACROSS INDIA.']}
-              animateOnMount
-            />
-            <motion.p
-              className="pf-cine-sub"
-              initial={{ opacity: 0, y: 16 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.7, duration: 0.8 }}
-            >
-              Powering the future of B2B electronics distribution — connecting technology products with
-              markets across North and South India.
-            </motion.p>
-          </div>
-          <div className="pf-cine-hero-chart">
-            <GrowthChart />
-          </div>
-        </div>
-      </section>
-
+     
       <div className="pf-cine-light-zone">
         <About />
         <Stats />
-        <WhatWeDo />
         <B2BStrength />
         <FeaturedWork />
         <OneGbKart />

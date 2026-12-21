@@ -7,8 +7,6 @@ import ScrollToTop from './components/ScrollToTop'
 import PageTransition from './components/PageTransition'
 import Home from './pages/Home'
 import About from './pages/About'
-import WhatWeDo from './pages/WhatWeDo'
-import OurGroup from './pages/OurGroup'
 import Leadership from './pages/Leadership'
 import VisionMission from './pages/VisionMission'
 import Contact from './pages/Contact'
@@ -34,8 +32,6 @@ function App() {
           <Routes location={location} key={location.pathname}>
             <Route path="/" element={<PageTransition><Home /></PageTransition>} />
             <Route path="/about" element={<PageTransition><About /></PageTransition>} />
-            <Route path="/what-we-do" element={<PageTransition><WhatWeDo /></PageTransition>} />
-            <Route path="/our-group" element={<PageTransition><OurGroup /></PageTransition>} />
             <Route path="/leadership" element={<PageTransition><Leadership /></PageTransition>} />
             <Route path="/vision-mission" element={<PageTransition><VisionMission /></PageTransition>} />
             <Route
