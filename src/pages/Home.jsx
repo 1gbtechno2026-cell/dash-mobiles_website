@@ -19,14 +19,16 @@ const heroItem = {
 const heroStats = [
   { value: '₹5,500+ Cr', label: 'Standalone turnover, FY 2025–26' },
   { value: '₹9,000+ Cr', label: 'Combined Group business volume' },
+  { value: '350+', label: 'Distributors Across India' },
+  
   
 ]
 
-const glanceStats = [
-  { value: '₹5,500+ Cr', label: 'Standalone turnover of Dashmobiles Private Limited in FY 2025–26' },
-  { value: '₹9,000+ Cr', label: 'Combined business volume of the Group' },
+// const glanceStats = [
+//   { value: '₹5,500+ Cr', label: 'Standalone turnover of Dashmobiles Private Limited in FY 2025–26' },
+//   { value: '₹9,000+ Cr', label: 'Combined business volume of the Group' },
   
-]
+// ]
 
 const categories = [
   { title: 'Smartphones & Mobile Devices', text: 'A broad portfolio of Android smartphones and Apple mobile devices.' },
@@ -108,15 +110,7 @@ function Home() {
         </div>
       </section>
 
-      <section className="section section--soft">
-        <div className="container">
-          <Reveal className="section-head">
-            <span className="eyebrow">Our Business at a Glance</span>
-            <h2>Scale That Defines Our Journey</h2>
-          </Reveal>
-          <StatGrid stats={glanceStats} />
-        </div>
-      </section>
+    
 
       <section className="section">
         <div className="container">

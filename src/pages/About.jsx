@@ -61,11 +61,11 @@ function About() {
         </div>
       </section>
 
-      <section className="section section--soft">
+      {/* <section className="section section--soft">
         <div className="container">
           <StatGrid stats={stats} />
         </div>
-      </section>
+      </section> */}
 
       <section className="section">
         <div className="container">

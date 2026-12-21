@@ -16,6 +16,7 @@ function StatGrid({ stats, dark = false }) {
   return (
     <motion.div
       className={`stat-grid ${dark ? 'stat-grid--dark' : ''}`}
+      style={{ '--stat-cols': Math.min(stats.length, 4) }}
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true, margin: '-60px' }}
