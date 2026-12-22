@@ -144,7 +144,7 @@ const leaders = [
   },
   {
     name: 'Mrs. Anupama Gupta',
-    role: 'Director, Dashmobiles Pvt. Ltd.',
+    role: 'Director, Dashmobiles Private Limited',
     photo: anupamaGuptaPhoto,
     bio: "As a key member of the leadership team, Anupama Gupta plays an important role in shaping the company's strategic direction and business growth. With a focus on innovation, operational excellence, and strong business relationships, she contributes to building a reliable and future-focused organisation.",
   },
