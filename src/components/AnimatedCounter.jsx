@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { useInView, animate } from 'framer-motion'
+import { animate } from 'framer-motion'
 
 function parseValue(raw) {
   const match = String(raw).match(/^([^\d]*)([\d,]+)(.*)$/)
@@ -16,9 +16,27 @@ function format(n, hasComma) {
 
 function AnimatedCounter({ value }) {
   const ref = useRef(null)
-  const inView = useInView(ref, { once: true, margin: '-80px' })
+  const [inView, setInView] = useState(false)
   const parsed = parseValue(value)
   const [display, setDisplay] = useState(parsed ? format(0, parsed.hasComma) : value)
+
+  // Own IntersectionObserver instance per counter (not a shared/pooled one),
+  // so one card's visibility state can never be dropped by another's.
+  useEffect(() => {
+    const node = ref.current
+    if (!node) return undefined
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries[0]?.isIntersecting) {
+          setInView(true)
+          observer.disconnect()
+        }
+      },
+      { rootMargin: '0px 0px -80px 0px', threshold: 0 }
+    )
+    observer.observe(node)
+    return () => observer.disconnect()
+  }, [])
 
   useEffect(() => {
     if (!inView || !parsed) return undefined

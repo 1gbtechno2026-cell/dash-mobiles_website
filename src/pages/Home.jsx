@@ -21,15 +21,9 @@ const heroStats = [
   { value: '₹5,500+ Cr', label: 'Standalone turnover, FY 2025–26' },
   { value: '₹9,000+ Cr', label: 'Combined Group business volume' },
   { value: '350+', label: 'Distributors Across India' },
-  
-  
+
 ]
 
-// const glanceStats = [
-//   { value: '₹5,500+ Cr', label: 'Standalone turnover of Dashmobiles Private Limited in FY 2025–26' },
-//   { value: '₹9,000+ Cr', label: 'Combined business volume of the Group' },
-  
-// ]
 
 const categories = [
   { title: 'Smartphones & Mobile Devices', text: 'A broad portfolio of Android smartphones and Apple mobile devices.' },
