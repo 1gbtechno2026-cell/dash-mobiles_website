@@ -3,8 +3,7 @@ import CtaBanner from '../components/CtaBanner'
 import Reveal from '../components/Reveal'
 import usePageTitle from '../hooks/usePageTitle'
 import shashwatAgarwalPhoto from '../assets/leadership/shashwat-agarwal.jpg'
-import nabinKhetanPhoto from '../assets/leadership/nabin-khetan.jpg'
-import rishiGuptaPhoto from '../assets/leadership/rishi-gupta.jpg'
+import anupamaGuptaPhoto from '../assets/leadership/anupama-gupta.jpeg'
 import './Leadership.css'
 
 const leaders = [
@@ -15,16 +14,10 @@ const leaders = [
     bio: 'As the CEO of Dashmobiles, Shashwat is the architect of our mission to build a powerful, future-ready B2B electronics distribution ecosystem connecting technology products with markets across India. With a focus on sustainable growth and cutting-edge performance, he drives our strategic initiatives and ensures our team remains at the forefront of the industry. His leadership continues to shape Dashmobiles into a brand synonymous with quality, reliability and forward-thinking innovation.',
   },
   {
-    name: 'Nabin Khetan',
-    role: 'CFO, Dashmobiles Private Limited',
-    photo: nabinKhetanPhoto,
-    bio: 'Nabin Khetan leads the financial operations at Dashmobiles with a focus on precision and scalable growth. By aligning our financial objectives with our core business goals, Nabin has streamlined our processes and ensured that our resources are utilized to deliver maximum value to our clients. His analytical approach and strategic foresight are vital to our mission, ensuring that Dashmobiles remains agile and resilient in an ever-evolving market.',
-  },
-  {
-    name: 'Rishi Gupta',
-    role: 'CXO, Dashmobiles Private Limited',
-    photo: rishiGuptaPhoto,
-    bio: 'As the CXO at Dashmobiles, Rishi is the driving force behind our commitment to excellence. He bridges the gap between complex technology and intuitive user experience, ensuring that every touchpoint with our brand is seamless, meaningful and impactful. By championing a user-first philosophy, Rishi leads our efforts to not only meet customer expectations but to anticipate their needs, positioning Dashmobiles as a leader in creating exceptional digital experiences.',
+    name: 'Anupama Gupta',
+    role: 'Director, Dashmobiles Pvt. Ltd.',
+    photo: anupamaGuptaPhoto,
+    bio: "As a key member of the leadership team, Anupama Gupta plays an important role in shaping the company's strategic direction and business growth. With a focus on innovation, operational excellence, and strong business relationships, she contributes to building a reliable and future-focused organisation.",
   },
 ]
 

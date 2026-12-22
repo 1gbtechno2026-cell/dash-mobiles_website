@@ -9,11 +9,7 @@ import RevealLines from '../components/RevealLines'
 import AnimatedCounter from '../components/AnimatedCounter'
 import Icon from '../components/Icon'
 import shashwatAgarwalPhoto from '../assets/leadership/shashwat-agarwal.jpg'
-import rishiGuptaPhoto from '../assets/leadership/rishi-gupta.jpg'
-import nabinKhetanPhoto from '../assets/leadership/nabin-khetan.jpg'
-import oneGbKartLogo from '../assets/brands/1gb-kart-logo.jpg'
-import oneGbKartIcon from '../assets/brands/1gb-kart-icon.png'
-import oneGbKartIconCard from '../assets/brands/1gb-kart-icon-card.jpg'
+import anupamaGuptaPhoto from '../assets/leadership/anupama-gupta.jpeg'
 
 import perfectTelelinksLogo from '../assets/brands/PERFECTTELILINKS_LOGO.jpg'
 import transparentDealsLogo from '../assets/brands/TRANSPARETN_LOGO.jpg'
@@ -134,48 +130,23 @@ const strengths = [
 ]
 
 const work = [
-  { no: '03', name: '1GB Techno Solutions Private Limited', tag: 'B2B Platform — 1GBKART.COM', logo: oneGbKartIconCard },
   { no: '04', name: 'Perfect Telelinks Private Limited', tag: 'Telecom & Electronics', logo: perfectTelelinksLogo },
   { no: '05', name: 'Dashmobiles Private Limited', tag: 'B2B Electronics Distribution', logo: dashmobilesLogo },
   { no: '06', name: 'Transparent Deals', tag: 'Group Company', logo: transparentDealsLogo },
   ]
 
-const kartPortfolio = [
-  'A single B2B marketplace for smartphones and electronics across every leading brand — built for large-volume, business-to-business ordering.',
-  'We feature top brands including Apple, Samsung, OnePlus, vivo, Oppo, Xiaomi, Realme and Tecno — making 1GBKART.COM a trusted destination for tech retailers and distributors across India.',
-]
-
-const kartBrands = ['Apple', 'Samsung', 'OnePlus', 'vivo', 'Oppo', 'Xiaomi', 'Realme', 'Motorola']
-
-const brandColors = {
-  Apple: '#c9ccd1',
-  Samsung: '#4b8bff',
-  OnePlus: '#eb0028',
-  vivo: '#6f93ff',
-  Oppo: '#3ddc84',
-  Xiaomi: '#ff6900',
-  Realme: '#ffd23d',
-  Motorola: '#4c9aff',
-}
-
 const leaders = [
   {
-    name: 'Shashwat Agarwal',
+    name: 'Mr. Shashwat Agarwal',
     role: 'Founder & CEO, Dashmobiles Private Limited',
     photo: shashwatAgarwalPhoto,
-    bio: 'As the CEO of Dashmobiles, Shashwat is the architect of our mission to build a powerful, future-ready B2B electronics distribution ecosystem connecting technology products with markets across India. With a focus on sustainable growth and cutting-edge performance, he drives our strategic initiatives and ensures our team remains at the forefront of the industry. His leadership continues to shape Dashmobiles into a brand synonymous with quality, reliability and forward-thinking innovation.',
+    bio: 'As the CEO of Dashmobiles, Shashwat Agarwal is the architect of our mission to build a powerful, future-ready B2B electronics distribution ecosystem connecting technology products with markets across India. With a focus on sustainable growth and cutting-edge performance, he drives our strategic initiatives and ensures our team remains at the forefront of the industry. His leadership continues to shape Dashmobiles into a brand synonymous with quality, reliability and forward-thinking innovation.',
   },
   {
-    name: 'Nabin Khetan',
-    role: 'CFO, Dashmobiles Private Limited',
-    photo: nabinKhetanPhoto,
-    bio: 'Nabin Khetan leads the financial operations at Dashmobiles with a focus on precision and scalable growth. By aligning our financial objectives with our core business goals, Nabin has streamlined our processes and ensured that our resources are utilized to deliver maximum value to our clients. His analytical approach and strategic foresight are vital to our mission, ensuring that Dashmobiles remains agile and resilient in an ever-evolving market.',
-  },
-  {
-    name: 'Rishi Gupta',
-    role: 'CXO, Dashmobiles Private Limited',
-    photo: rishiGuptaPhoto,
-    bio: 'As the CXO at Dashmobiles, Rishi is the driving force behind our commitment to excellence. He bridges the gap between complex technology and intuitive user experience, ensuring that every touchpoint with our brand is seamless, meaningful and impactful. By championing a user-first philosophy, Rishi leads our efforts to not only meet customer expectations but to anticipate their needs, positioning Dashmobiles as a leader in creating exceptional digital experiences.',
+    name: 'Mrs. Anupama Gupta',
+    role: 'Director, Dashmobiles Pvt. Ltd.',
+    photo: anupamaGuptaPhoto,
+    bio: "As a key member of the leadership team, Anupama Gupta plays an important role in shaping the company's strategic direction and business growth. With a focus on innovation, operational excellence, and strong business relationships, she contributes to building a reliable and future-focused organisation.",
   },
 ]
 

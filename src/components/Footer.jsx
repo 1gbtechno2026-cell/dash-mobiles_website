@@ -12,7 +12,6 @@ const explore = [
 
 const group = [
   'Dashmobiles Private Limited',
-  '1GB Techno Solutions Private Limited',
   'Perfect Telelinks Private Limited',
   'Transparent Deals'
 ]
