@@ -1,6 +1,5 @@
-import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { motion, useScroll, useTransform } from 'framer-motion'
+import { motion } from 'framer-motion'
 import Scene from '../three/Scene'
 import useLenis from '../hooks/useLenis'
 import usePrefersReducedMotion from '../hooks/usePrefersReducedMotion'
@@ -320,35 +319,9 @@ function B2BStrength() {
 }
 
 function FeaturedWork() {
-  const targetRef = useRef(null)
-  const rowRef = useRef(null)
-  // Measured rather than hardcoded — the row's content width grows every time
-  // a company is added, and a fixed percentage falls short (CSS % transforms
-  // resolve against the row's own layout width, not its scrollWidth).
-  const [endX, setEndX] = useState('-100%')
-
-  useEffect(() => {
-    function measure() {
-      const row = rowRef.current
-      if (!row) return
-      const overflow = row.scrollWidth - window.innerWidth + 32
-      if (overflow <= 0) {
-        setEndX('0%')
-        return
-      }
-      setEndX(`-${(overflow / window.innerWidth) * 100}%`)
-    }
-    measure()
-    window.addEventListener('resize', measure)
-    return () => window.removeEventListener('resize', measure)
-  }, [])
-
-  const { scrollYProgress } = useScroll({ target: targetRef, offset: ['start start', 'end end'] })
-  const x = useTransform(scrollYProgress, [0, 1], ['0%', endX])
-
   return (
-    <section className="pf-cine-work" ref={targetRef}>
-      <div className="pf-cine-work-sticky">
+    <section className="pf-cine-work">
+      <div className="pf-cine-work-inner">
         <div className="pf-cine-container pf-cine-work-head">
           <span className="pf-cine-eyebrow">Our Group</span>
           <h2 className="pf-cine-work-heading">A Diversified Business Ecosystem</h2>
@@ -357,7 +330,7 @@ function FeaturedWork() {
             distribution, technology products .
           </p>
         </div>
-        <motion.div className="pf-cine-work-row" style={{ x }} ref={rowRef}>
+        <div className="pf-cine-container pf-cine-work-row">
           {work.map((item) => (
             <div className="pf-cine-card" key={item.name}>
               <div className="pf-cine-card-top">
@@ -375,7 +348,7 @@ function FeaturedWork() {
               <span className="pf-cine-card-tag">{item.tag}</span>
             </div>
           ))}
-        </motion.div>
+        </div>
       </div>
     </section>
   )
