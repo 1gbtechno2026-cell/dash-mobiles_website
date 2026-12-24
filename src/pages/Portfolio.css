@@ -1017,7 +1017,8 @@
   }
 
   .pf-cine-card {
-    min-height: 340px;
+    min-height: 0;
+    gap: 28px;
     padding: 28px 24px;
   }
 

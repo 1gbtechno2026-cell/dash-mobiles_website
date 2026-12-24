@@ -31,10 +31,12 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 body {
   margin: 0;
+  overflow-x: clip;
   font: 400 16px/1.6 var(--sans);
   color: var(--ink);
   background: var(--paper);
