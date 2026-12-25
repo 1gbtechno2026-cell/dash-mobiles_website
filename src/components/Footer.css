@@ -49,6 +49,18 @@
   transition: color 0.15s ease;
 }
 
+@media (max-width: 900px) {
+  .footer-col ul {
+    gap: 0;
+  }
+
+  .footer-col li a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+}
+
 .footer-col a:hover {
   color: #ffffff;
 }

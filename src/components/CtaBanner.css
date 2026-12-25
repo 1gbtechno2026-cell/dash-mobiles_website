@@ -38,6 +38,6 @@
 .cta-banner-actions {
   display: flex;
   gap: 12px;
-  flex-shrink: 0;
+  max-width: 100%;
   flex-wrap: wrap;
 }

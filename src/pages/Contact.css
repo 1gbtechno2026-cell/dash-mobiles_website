@@ -29,6 +29,9 @@
 }
 
 .contact-list a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   color: var(--ink);
   font-weight: 600;
   transition: color 0.15s ease;
@@ -62,8 +65,9 @@
 
 .form-row input,
 .form-row textarea {
+  /* 16px stops iOS Safari zooming the page on focus */
   font: inherit;
-  font-size: 15px;
+  font-size: 16px;
   padding: 12px 14px;
   border-radius: var(--radius-sm);
   border: 1px solid var(--line);
@@ -88,4 +92,17 @@
     grid-template-columns: 1fr;
     gap: 40px;
   }
+}
+
+.form-note {
+  margin-top: 14px;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.form-note a {
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: underline;
 }

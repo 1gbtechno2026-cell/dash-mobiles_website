@@ -27,6 +27,19 @@ function Navbar() {
     setOpen(false)
   }, [])
 
+  // Lock page scroll behind the open mobile menu; close it if the screen grows past the mobile breakpoint.
+  useEffect(() => {
+    document.body.classList.toggle('nav-open', open)
+    const onResize = () => {
+      if (window.innerWidth > 900) setOpen(false)
+    }
+    window.addEventListener('resize', onResize)
+    return () => {
+      document.body.classList.remove('nav-open')
+      window.removeEventListener('resize', onResize)
+    }
+  }, [open])
+
   return (
     <header className={`navbar ${scrolled ? 'navbar--scrolled' : ''}`}>
       <div className="container navbar-inner">

@@ -101,6 +101,10 @@
 }
 
 @media (max-width: 900px) {
+  body.nav-open {
+    overflow: hidden;
+  }
+
   /* backdrop-filter would make the header the containing block of the
      fixed menu below, pushing it off-screen and widening the page. */
   .navbar {

@@ -14,6 +14,7 @@ const initialForm = { name: '', company: '', phone: '', message: '' }
 function Contact() {
   usePageTitle('Contact & Partner With Us')
   const [form, setForm] = useState(initialForm)
+  const [submitted, setSubmitted] = useState(false)
 
   const handleChange = (event) => {
     const { name, value } = event.target
@@ -26,6 +27,7 @@ function Contact() {
     const body = encodeURIComponent(
       `Name: ${form.name}\nCompany: ${form.company}\nPhone: ${form.phone}\n\nMessage:\n${form.message}`,
     )
+    setSubmitted(true)
     window.location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`
   }
 
@@ -86,6 +88,13 @@ function Contact() {
               <textarea id="message" name="message" rows="5" required value={form.message} onChange={handleChange} placeholder="Tell us about your business and partnership interest" />
             </div>
             <button type="submit" className="btn btn--primary">Send Enquiry</button>
+            {submitted ? (
+              <p className="form-note" role="status">
+                Your email app should open with the enquiry ready to send. If nothing opens, email us
+                at <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> or call{' '}
+                <a href={`tel:${CONTACT_PHONE_TEL}`}>{CONTACT_PHONE_DISPLAY}</a>.
+              </p>
+            ) : null}
           </Reveal>
         </div>
       </section>
